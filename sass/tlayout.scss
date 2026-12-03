@@ -5,6 +5,19 @@
   max-width: 45em;
   margin: 0 auto;
 }
+
 #layout-header {
   grid-column: 1 / -1;
+}
+
+body {
+  background-color: #f9f0ff;
+  font-family: "Crimson Text";
+}
+
+a {
+  color: #0033ff
+}
+a:hover {
+  color: #33aaff
 }
