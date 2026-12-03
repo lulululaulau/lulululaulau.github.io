@@ -21,3 +21,12 @@ a {
 a:hover {
   color: #33aaff
 }
+
+@media screen and (max-width: 55rem) {
+  #wrapper {
+    grid-template-columns: 1fr; // revert to a single column
+  }
+  #layout-nav {
+    order: 1; // this bumps the navigation down to the bottom
+  }
+}
