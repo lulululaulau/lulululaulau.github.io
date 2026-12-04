@@ -19,7 +19,7 @@
       <aside id="layout-nav">
         {% set root = get_section(path="_index.md") %}
         {% for p in root.pages %}
-          <p>
+          <p {% if p.extra.weight % 10 != 0 %} style="text-indent:30px;" {% endif %}>
             <a href="{{ p.permalink }}">{{ p.title }}</a>
           </p>
         {% endfor %}
